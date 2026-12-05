@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMCI Grading Sheet — Diamond in the Rough | Practical Income Investing</title>
+<meta name="description" content="Free Diamond in the Rough grading sheet for Super Micro Computer (SMCI): business, balance-sheet flaws, valuation and the cash-secured put trade, with dated sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a jeweler's grading report for a stock, calm and exact
+   IDEA: a gem certificate (GIA-style) issued by Practical Income Investing
+   PICTURE: the certificate seal with the verdict, beside the four grades
+   COLOUR and TYPE: PII brand: near-black, PII green, certificate gold; Montserrat + Inter
+   LAYOUT: certificate header band, grade cards, play math, watch list, sources */
+:root{color-scheme:light dark;--bg:light-dark(#f6f6f1,#0c0f0c);--card:light-dark(#fff,#141a14);--ink:light-dark(#121512,#eef2ec);--mute:light-dark(#5a625a,#9aa59a);--line:light-dark(#dcdfd6,#263026);--green:light-dark(#3f8f12,#7dd23b);--gold:light-dark(#9a6b00,#e3b448);--red:light-dark(#b3261e,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800;text-wrap:balance}
+h2{font-size:24px;font-weight:800;margin-bottom:14px}
+h3{font-size:18px;font-weight:600}
+a{color:var(--green)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:linear-gradient(160deg,#0c140c 0%,#0a0d0a 60%,#13150a 100%);color:#eef2ec;border-bottom:3px solid #e3b448}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand img.pii{height:56px}.brand img.ditr{height:64px;max-width:62vw;object-fit:contain}
+.cert{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:28px}
+.cert p{color:#c9d2c6;max-width:60ch}
+.meta{font-size:14px;color:#9aa59a;margin-top:8px}
+.seal{position:relative;aspect-ratio:1;max-width:300px;width:100%;margin-inline:auto}
+.seal svg{width:100%;height:100%}
+.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card .k{font:800 13px Montserrat,sans-serif;color:var(--gold)}
+.card .big{font:800 clamp(26px,3.4vw,34px)/1.1 Montserrat,sans-serif;margin:6px 0 8px;white-space:nowrap}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:4px 0}
+.flag{color:var(--red)}.ok{color:var(--green)}
+.src{font-size:13px;color:var(--mute);margin-top:10px}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-size:14px;color:var(--mute);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.note{border-left:3px solid var(--gold);padding:8px 14px;background:var(--card);border-radius:0 10px 10px 0}
+.disc{font-size:14px;color:var(--mute)}
+ol li,ul li{margin:6px 0}
+@media(max-width:760px){.cert,.two{grid-template-columns:1fr}.seal{max-width:220px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.seal svg{animation:stamp .7s cubic-bezier(.2,1.6,.4,1) both}@keyframes stamp{from{transform:scale(1.6) rotate(-14deg);opacity:0}to{transform:scale(1) rotate(-6deg);opacity:1}}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header class="band hero"><div class="wrap">
+ <div class="brand"><a href="../free-resources.html"><img class="pii" alt="Practical Income Investing" src="../pii-emblem-3d.png"></a><img class="ditr" alt="Diamond in the Rough" src="../img/diamond-in-the-rough-emblem.webp"></div>
+ <div class="cert">
+  <div>
+   <h1>Super Micro Computer (SMCI) grading sheet</h1>
+   <p>The full grading behind the Diamond in the Rough episode: how the business makes money, what's hiding inside, what you pay, and the trade I'm running on it. Every number links to its source.</p>
+   <div class="meta">Data as of December 5, 2026 · Price $24.53 · Next report after the quarter closes December 31, 2026</div>
+  </div>
+  <div class="seal" role="img" aria-label="Verdict: rough diamond, heavy inclusions">
+   <svg viewBox="0 0 300 300" style="transform:rotate(-6deg)">
+    <defs><radialGradient id="wax" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#3b7d16"/><stop offset=".7" stop-color="#1f4a0b"/><stop offset="1" stop-color="#12300a"/></radialGradient>
+    <path id="ring" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/></defs>
+    <path d="M150 12 C190 18 210 8 238 36 C268 62 284 92 288 130 C294 170 280 206 256 236 C230 268 196 290 150 288 C104 292 70 274 44 246 C18 216 8 184 12 146 C14 108 30 72 60 44 C88 18 116 8 150 12Z" fill="url(#wax)"/>
+    <circle cx="150" cy="150" r="98" fill="none" stroke="#e3b448" stroke-width="3"/>
+    <text font-family="Montserrat" font-weight="800" font-size="15" fill="#e3b448" letter-spacing="2"><textPath href="#ring">DIAMOND IN THE ROUGH · GRADED DEC 2026 ·</textPath></text>
+    <path d="M150 82 l30 22 -30 40 -30 -40z M120 104 h60" fill="none" stroke="#eef2ec" stroke-width="3" stroke-linejoin="round"/>
+    <text x="150" y="176" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="25" fill="#eef2ec">ROUGH</text>
+    <text x="150" y="203" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="25" fill="#eef2ec">DIAMOND</text>
+    <text x="150" y="226" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="13" fill="#e3b448">HEAVY INCLUSIONS</text>
+   </svg>
+  </div>
+ </div>
+</div></header>
+
+<section class="band"><div class="wrap">
+ <h2>The four grades</h2>
+ <div class="grades">
+  <div class="card"><div class="k">CUT · how it makes money</div><div class="big">$72B–$82B</div>
+   <p>Super Micro builds the server racks AI data centers run on. That's its full-year sales forecast for the fiscal year ending June 2027.</p>
+   <ul><li>Last quarter: $19.9B in sales, up from $5.0B a year earlier</li><li class="flag">One customer was 44% of last quarter's sales (28% for the prior fiscal year)</li></ul>
+   <div class="src">Q1 FY27 release and prepared remarks, Nov 3, 2026</div></div>
+  <div class="card"><div class="k">CLARITY · what's hiding inside</div><div class="big">3 inclusions</div>
+   <ul><li class="flag">Gross margin fell from 17.5% to 12.7% in one quarter; full-year guide is 11.8%–12.2%</li><li class="flag">Burned $7.0B of free cash flow last fiscal year, and still negative last quarter (−$481M)</li><li class="flag">Federal prosecutors are investigating whether its servers were smuggled into China. Super Micro says it's cooperating, and the company hasn't been charged.</li></ul>
+   <div class="src">Prepared remarks, Nov 3, 2026 · Bloomberg via Yahoo Finance, Nov 12, 2026 · CNN, Dec 2, 2026</div></div>
+  <div class="card"><div class="k">CARAT · what you pay</div><div class="big">~5× earnings</div>
+   <ul><li>Market value about $16B (Dec 4 close)</li><li>About 1.4× book value</li><li>Cash $6.9B against $8.6B of bank debt and convertible notes: net debt $1.7B</li></ul>
+   <div class="src">Robinhood fundamentals, Dec 4, 2026 close · Prepared remarks, Nov 3, 2026</div></div>
+  <div class="card"><div class="k">MY PLAY · what it pays me to wait</div><div class="big">~61% / yr</div>
+   <p>Selling the $22 put expiring January 15, 2027 for about $1.50. Details below.</p>
+   <div class="src">My own trade, priced Dec 5, 2026</div></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+ <div>
+  <h2>My play, worked out</h2>
+  <table class="stack"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
+   <tr><td>Share price</td><td class="n">$24.53</td></tr>
+   <tr><td>Daily support</td><td class="n">$23.33</td></tr>
+   <tr><td>Put sold</td><td class="n">$22 strike, Jan 15, 2027</td></tr>
+   <tr><td>Days to expiration</td><td class="n">41</td></tr>
+   <tr><td>Premium collected</td><td class="n">~$1.50 ($150 per contract)</td></tr>
+   <tr><td>Cash set aside</td><td class="n">$2,200 per contract</td></tr>
+   <tr><td>Return if it expires</td><td class="n">6.8% in 41 days</td></tr>
+   <tr><td>Annualized (simple)</td><td class="n">~61%</td></tr>
+   <tr><td>Cost if assigned</td><td class="n">$20.50 (16.4% below today)</td></tr>
+  </tbody></table>
+  <p class="note">Disclosure: I own 100 shares of SMCI and sell options on it. If the stock falls below $20.50 I'm losing money on the put just like a shareholder. Selling puts gets you paid to take the risk; it doesn't remove it.</p>
+ </div>
+ <div>
+  <h2>My rules for a put like this</h2>
+  <ol>
+   <li><b>At least 30% a year</b> on the cash set aside. <span class="ok">This one: ~61%.</span></li>
+   <li><b>IV rank of 30 or higher</b>, so the premium is rich. <span class="ok">This one: 53 (IV percentile 60, IV 87%).</span></li>
+   <li><b>Around 20 delta</b>, adjusted to the chart.</li>
+   <li><b>Strike just under support.</b> <span class="ok">$22 sits below the $23.33 daily support.</span></li>
+   <li><b>Only on a company I'd be happy to own</b> at the strike.</li>
+  </ol>
+  <h2 style="margin-top:28px">What to watch next</h2>
+  <ul>
+   <li>The December-quarter report: the company guided to $19.5B–$21.5B in sales.</li>
+   <li>Any news on the federal smuggling investigation.</li>
+   <li>How concentrated sales stay with the one big customer.</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Sources</h2>
+ <ul>
+  <li><a href="https://ir.supermicro.com/news/news-details/2026/Supermicro-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx">Supermicro Q1 FY2027 financial results</a>, Nov 3, 2026</li>
+  <li><a href="https://s204.q4cdn.com/707617056/files/content_files/FQ127-Prepared-Remarks.pdf">Supermicro FQ1'27 prepared remarks</a>, Nov 3, 2026</li>
+  <li><a href="https://finance.yahoo.com/markets/stocks/articles/super-micro-priced-goes-bankrupt-021038816.html">Yahoo Finance on the Bloomberg probe report</a>, Nov 2026</li>
+  <li><a href="https://keyt.com/politics/cnn-us-politics/2026/12/02/justice-department-intensifies-criminal-probe-of-companies-connected-to-alleged-nvidia-chip-smuggling/">CNN: Justice Department intensifies chip-smuggling probe</a>, Dec 2, 2026</li>
+  <li>Robinhood fundamentals and options chain, Dec 4–5, 2026</li>
+ </ul>
+ <p class="disc"><b>Not financial advice. Do your own research.</b> This sheet is for education. Prices and figures change; check them before you act. I hold a position in SMCI. Practical Income Investing · <a href="../free-resources.html">More free resources</a></p>
+</div></section>
+</body></html>
