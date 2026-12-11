@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCHP Grading Sheet — Diamond in the Rough | Practical Income Investing</title>
+<meta name="description" content="Free Diamond in the Rough grading sheet for Microchip Technology (MCHP): the earnings recovery, PMC Solutions, post-quantum security, debt and dilution, valuation scenarios and the cash-secured put plan, with dated sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a jeweler's grading report for a stock, calm and exact
+   IDEA: a gem certificate (GIA-style) issued by Practical Income Investing
+   PICTURE: the certificate seal with the verdict, beside the four grades
+   COLOUR and TYPE: PII brand: near-black, PII green, certificate gold; Montserrat + Inter
+   LAYOUT: certificate header band, grade cards, play math, watch list, sources */
+:root{color-scheme:light dark;--bg:light-dark(#f6f6f1,#0c0f0c);--card:light-dark(#fff,#141a14);--ink:light-dark(#121512,#eef2ec);--mute:light-dark(#5a625a,#9aa59a);--line:light-dark(#dcdfd6,#263026);--green:light-dark(#3f8f12,#7dd23b);--gold:light-dark(#9a6b00,#e3b448);--red:light-dark(#b3261e,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800;text-wrap:balance}
+h2{font-size:24px;font-weight:800;margin-bottom:14px}
+h3{font-size:18px;font-weight:600}
+a{color:var(--green)}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:linear-gradient(160deg,#0c140c 0%,#0a0d0a 60%,#13150a 100%);color:#eef2ec;border-bottom:3px solid #e3b448}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand img.pii{height:56px}.brand img.ditr{height:64px;max-width:62vw;object-fit:contain}
+.cert{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:28px}
+.cert p{color:#c9d2c6;max-width:60ch}
+.meta{font-size:14px;color:#9aa59a;margin-top:8px}
+.seal{position:relative;aspect-ratio:1;max-width:300px;width:100%;margin-inline:auto}
+.seal svg{width:100%;height:100%}
+.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card .k{font:800 13px Montserrat,sans-serif;color:var(--gold)}
+.card .big{font:800 clamp(26px,3.4vw,34px)/1.1 Montserrat,sans-serif;margin:6px 0 8px;white-space:nowrap}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:4px 0}
+.flag{color:var(--red)}.ok{color:var(--green)}
+.src{font-size:13px;color:var(--mute);margin-top:10px}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-size:14px;color:var(--mute);font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.note{border-left:3px solid var(--gold);padding:8px 14px;background:var(--card);border-radius:0 10px 10px 0}
+.disc{font-size:14px;color:var(--mute)}
+ol li,ul li{margin:6px 0}
+@media(max-width:760px){.cert,.two{grid-template-columns:1fr}.seal{max-width:220px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.seal svg{animation:stamp .7s cubic-bezier(.2,1.6,.4,1) both}@keyframes stamp{from{transform:scale(1.6) rotate(-14deg);opacity:0}to{transform:scale(1) rotate(-6deg);opacity:1}}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header class="band hero"><div class="wrap">
+ <div class="brand"><a href="../free-resources.html"><img class="pii" alt="Practical Income Investing" src="../pii-emblem-3d.png"></a><img class="ditr" alt="Diamond in the Rough" src="../img/diamond-in-the-rough-emblem.webp"></div>
+ <div class="cert">
+  <div>
+   <h1>Microchip Technology (MCHP) grading sheet</h1>
+   <p>The full grading behind Diamond in the Rough #3: a real earnings recovery, three catalysts, the flaws inside, what you pay, and how I'd put capital to work. Every number has a dated source.</p>
+   <div class="meta">Data as of December 10, 2026 close · Price $57.20 · 46% below the $105.91 52-week high (May 8, 2026) · Next report tentatively ~Feb 4, 2027 (not confirmed by Microchip)</div>
+  </div>
+  <div class="seal" role="img" aria-label="Verdict: rough diamond, heavy inclusions">
+   <svg viewBox="0 0 300 300" style="transform:rotate(-6deg)">
+    <defs><radialGradient id="wax" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#3b7d16"/><stop offset=".7" stop-color="#1f4a0b"/><stop offset="1" stop-color="#12300a"/></radialGradient>
+    <path id="ring" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/></defs>
+    <path d="M150 12 C190 18 210 8 238 36 C268 62 284 92 288 130 C294 170 280 206 256 236 C230 268 196 290 150 288 C104 292 70 274 44 246 C18 216 8 184 12 146 C14 108 30 72 60 44 C88 18 116 8 150 12Z" fill="url(#wax)"/>
+    <circle cx="150" cy="150" r="98" fill="none" stroke="#e3b448" stroke-width="3"/>
+    <text font-family="Montserrat" font-weight="800" font-size="15" fill="#e3b448" letter-spacing="2"><textPath href="#ring">DIAMOND IN THE ROUGH · GRADED DEC 2026 ·</textPath></text>
+    <path d="M150 82 l30 22 -30 40 -30 -40z M120 104 h60" fill="none" stroke="#eef2ec" stroke-width="3" stroke-linejoin="round"/>
+    <text x="150" y="164" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="25" fill="#eef2ec">ROUGH</text>
+    <text x="150" y="190" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="25" fill="#eef2ec">DIAMOND</text>
+    <text x="150" y="210" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="12" fill="#e3b448">HEAVY INCLUSIONS</text>
+   </svg>
+  </div>
+ </div>
+</div></header>
+
+<section class="band"><div class="wrap">
+ <h2>The four grades</h2>
+ <div class="grades">
+  <div class="card"><div class="k">CUT · the recovery</div><div class="big">+42.2% sales</div>
+   <p>Microchip makes microcontrollers, analog, connectivity and security chips for cars, factories, aerospace, defense and data centers. Long design cycles and a big ecosystem of parts and software keep customers sticky.</p>
+   <table class="stack"><thead><tr><th>Sept quarter (GAAP)</th><th>2025</th><th>2026</th></tr></thead><tbody>
+    <tr><td>Revenue</td><td class="n">$1.140B</td><td class="n">$1.622B</td></tr>
+    <tr><td>Gross margin</td><td class="n">55.9%</td><td class="n">65.9%</td></tr>
+    <tr><td>Operating income</td><td class="n">$88.9M</td><td class="n">$464.5M</td></tr>
+    <tr><td>Operating margin</td><td class="n">7.8%</td><td class="n">28.6%</td></tr>
+    <tr><td>Net income to common</td><td class="n">$13.9M</td><td class="n">$373.6M</td></tr>
+    <tr><td>Diluted EPS</td><td class="n">$0.03</td><td class="n">$0.68</td></tr>
+   </tbody></table>
+   <div class="src">Q2 FY2027 results, Nov 5, 2026</div></div>
+  <div class="card"><div class="k">CLARITY · what's hiding inside</div><div class="big">3 inclusions</div>
+   <ul><li class="flag">Debt principal $5.55B vs cash $457M: net debt ~$5.09B, plus $1.485B of preferred stock ahead of common</li><li class="flag">~$53M of infrequent September-quarter revenue that management doesn't expect to repeat</li><li class="flag">Preferred converts ~March 15, 2028: 23.77M–29.12M gross new shares (4.4%–5.4%). Capped calls may offset some of it.</li><li>Also: cyclical demand, capex may rise from low levels, PMC split may disappoint, PQC spending may be slow</li></ul>
+   <div class="src">10-Q for quarter ended Sept 30, 2026 · Preferred pricing release, Mar 21, 2025</div></div>
+  <div class="card"><div class="k">CARAT · what you pay</div><div class="big">~15× forward</div>
+   <table class="stack"><thead><tr><th>Dec 7, 2026</th><th>MCHP</th><th>NXPI</th><th>TXN</th></tr></thead><tbody>
+    <tr><td>Trailing P/E</td><td class="n">45.66×</td><td class="n">20.32×</td><td class="n">35.55×</td></tr>
+    <tr><td>Forward P/E</td><td class="n">14.95×</td><td class="n">14.74×</td><td class="n">23.91×</td></tr>
+    <tr><td>Price / FCF</td><td class="n">22.65×</td><td class="n">18.58×</td><td class="n">34.25×</td></tr>
+   </tbody></table>
+   <p class="src">Trailing P/E uses GAAP earnings; forward P/E uses adjusted estimates, so the gap isn't all growth. MCHP's last five fiscal year-end readings averaged 28.41× forward P/E and 24.80× P/FCF (five annual observations). Market cap $31.11B (Dec 10).</p>
+   <div class="src">StockAnalysis ratios, Dec 7, 2026 · Robinhood, Dec 10, 2026</div></div>
+  <div class="card"><div class="k">CAPITAL · putting it to work</div><div class="big">$54.40 entry</div>
+   <p>Base value $68 less a 20% margin of safety. The cash-secured put plan is below.</p>
+   <div class="src">Illustrative assumptions, not forecasts</div></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+ <div>
+  <h2>Three catalysts</h2>
+  <ol>
+   <li><b>Raised guidance.</b> Dec-quarter sales guide moved from down 3% to up 1% (Nov 5) to down 1% to up 1% sequentially (Nov 29).</li>
+   <li><b>PMC Solutions.</b> Data center business to operate standalone from April 1, 2027, report separately from the June 2027 quarter; Microchip intends to pursue an IPO over the next 12–18 months and keep at least 80%. Management intentions, not guarantees.</li>
+   <li><b>Post-quantum security.</b> After the NSA's Dec 2, 2026 call to accelerate (building on Executive Order 14412, June 2026) and OpenAI and Anthropic's Dec 5 plan to migrate in 1H 2027, Microchip and PMC Solutions launched a PQC lineup on Dec 10, including MEC175xB embedded controllers, TS1800 root of trust controllers and Switchtec Gen 6 PCIe switches. <span class="flag">No PQC revenue or orders reported yet; none included in our valuation.</span></li>
+  </ol>
+  <h2 style="margin-top:28px">Cash flow, six months to Sept 30, 2026</h2>
+  <table class="stack"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
+   <tr><td>Operating cash flow</td><td class="n">$930.7M (vs $363.7M)</td></tr>
+   <tr><td>Capital expenditure</td><td class="n">$37.0M</td></tr>
+   <tr><td>Free cash flow</td><td class="n">$893.7M</td></tr>
+   <tr><td>Common + preferred dividends</td><td class="n">$494.5M + $55.6M</td></tr>
+   <tr><td>Left after both dividends</td><td class="n">$343.6M (~1.62× coverage)</td></tr>
+  </tbody></table>
+  <p class="src">Capex is unusually low and flatters free cash flow.</p>
+ </div>
+ <div>
+  <h2>Fair-value scenarios</h2>
+  <table class="stack"><thead><tr><th>Case</th><th>EPS</th><th>P/E</th><th>Value</th><th>vs $57.20</th></tr></thead><tbody>
+   <tr><td>Bear</td><td class="n">$2.75</td><td class="n">13×</td><td class="n">$35.75</td><td class="n flag">−37.5%</td></tr>
+   <tr><td>Base</td><td class="n">$4.00</td><td class="n">17×</td><td class="n">$68.00</td><td class="n">+18.9%</td></tr>
+   <tr><td>Bull</td><td class="n">$4.75</td><td class="n">22×</td><td class="n">$104.50</td><td class="n ok">+82.7%</td></tr>
+  </tbody></table>
+  <p class="src">Illustrative normalized adjusted EPS assumptions, not analyst targets, forecasts or guaranteed outcomes. No separate value added for PMC Solutions or PQC.</p>
+  <h2 style="margin-top:28px">My play, worked out</h2>
+  <table class="stack"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
+   <tr><td>Support</td><td class="n">~$55 shelf · $53.42 52-wk low</td></tr>
+   <tr><td>Candidate put</td><td class="n">$50 strike, Jan 15, 2027</td></tr>
+   <tr><td>Mid price, Dec 10 close</td><td class="n">~$1.73 (bid $1.40 / ask $2.05)</td></tr>
+   <tr><td>Delta</td><td class="n">~0.22</td></tr>
+   <tr><td>Return if it expires</td><td class="n">3.45% in 36 days</td></tr>
+   <tr><td>Annualized (simple, gross)</td><td class="n">~35% (~28% at the bid)</td></tr>
+   <tr><td>Cost if assigned</td><td class="n">$48.27</td></tr>
+  </tbody></table>
+  <p class="note">Historical prices, not a live quote. Annualized premium is a yardstick, not an actual investment return. Assignment means buying 100 shares at the strike; below $48.27 the position loses money like any shareholder. Disclosure: I don't own MCHP. I'm considering selling a cash-secured put on it.</p>
+  <h2 style="margin-top:28px">Thesis breaks if</h2>
+  <ul><li>Revenue shrinks again</li><li>Margins deteriorate</li><li>Net debt rises</li><li>Cash can't cover dividends and obligations</li></ul>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Sources</h2>
+ <ul>
+  <li><a href="https://www.sec.gov/Archives/edgar/data/0000827054/000082705426000061/exhibit991q2fy27.htm">Microchip Q2 FY2027 results (8-K exhibit 99.1)</a>, Nov 5, 2026</li>
+  <li><a href="https://ir.microchip.com/sec-filings/all-sec-filings/content/0000827054-26-000062/mchp-20260930.htm">Microchip 10-Q, quarter ended Sept 30, 2026</a>, Nov 5, 2026</li>
+  <li><a href="https://finviz.com/news/427669/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter">Microchip: PMC Solutions separation and raised guidance</a>, Nov 29, 2026</li>
+  <li><a href="https://ir.microchip.com/news-events/press-releases/detail/1434/microchip-and-pmc-solutions-accelerate-transition-to-post-quantum-cryptography">Microchip and PMC Solutions accelerate transition to post-quantum cryptography</a>, Dec 10, 2026</li>
+  <li><a href="https://ir.microchip.com/news-events/press-releases/detail/1299/microchip-technology-announces-pricing-of-offering-of-depositary-shares-representing-interests-in-series-a-mandatory-convertible-preferred-stock">Series A mandatory convertible preferred pricing</a>, Mar 21, 2025</li>
+  <li><a href="https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks">Executive Order 14412</a>, June 2026 · <a href="https://www.eweek.com/news/openai-anthropic-post-quantum-migration/">eWeek on the OpenAI/Anthropic statement and NSA advisory</a>, Dec 6, 2026</li>
+  <li><a href="https://stockanalysis.com/stocks/mchp/financials/ratios/">StockAnalysis ratios: MCHP</a>, <a href="https://stockanalysis.com/stocks/nxpi/financials/ratios/">NXPI</a>, <a href="https://stockanalysis.com/stocks/txn/financials/ratios/">TXN</a>, Dec 7, 2026</li>
+  <li>Robinhood quotes, fundamentals and options chain, Dec 10, 2026 close</li>
+ </ul>
+ <p class="disc"><b>Not financial advice. Do your own research.</b> This sheet is for education. Options involve significant risk and are not suitable for all investors. Prices and figures change; check them before you act. Disclosure: I don't own MCHP. I'm considering selling a cash-secured put on it. Practical Income Investing · <a href="../free-resources.html">More free resources</a></p>
+</div></section>
+</body></html>
