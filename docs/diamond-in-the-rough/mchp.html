@@ -28,7 +28,21 @@ a{color:var(--green)}
 .meta{font-size:14px;color:#9aa59a;margin-top:8px}
 .seal{position:relative;aspect-ratio:1;max-width:300px;width:100%;margin-inline:auto}
 .seal svg{width:100%;height:100%}
-.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.grades{display:grid;grid-template-columns:1fr;gap:16px}
+.grade{display:grid;grid-template-columns:minmax(200px,260px) minmax(0,1fr);gap:28px;align-items:start;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:22px 24px}
+.grade .k{font:800 13px Montserrat,sans-serif;color:var(--gold);letter-spacing:.04em}
+.grade .big{font:800 clamp(28px,3.4vw,36px)/1.1 Montserrat,sans-serif;margin:8px 0 6px}
+.grade .lead{color:var(--mute);font-size:15px;margin:0}
+.grade ul{margin:0;padding-left:18px}.grade li{margin:6px 0}
+.tw{overflow-x:auto}
+table.num{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+table.num th,table.num td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.num th{font-size:13px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+table.num th:first-child,table.num td:first-child{text-align:left;padding-left:0}
+table.num th:not(:first-child),table.num td:not(:first-child){text-align:right;white-space:nowrap}
+table.num th:last-child,table.num td:last-child{padding-right:0}
+@media(max-width:760px){.grade{grid-template-columns:1fr;gap:12px;padding:18px 14px}}
+@media(max-width:600px){table.num{font-size:13px}table.num th,table.num td{padding:8px 4px}table.num th{font-size:11px;letter-spacing:0}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .card .k{font:800 13px Montserrat,sans-serif;color:var(--gold)}
 .card .big{font:800 clamp(26px,3.4vw,34px)/1.1 Montserrat,sans-serif;margin:6px 0 8px;white-space:nowrap}
@@ -74,31 +88,33 @@ ol li,ul li{margin:6px 0}
 <section class="band"><div class="wrap">
  <h2>The four grades</h2>
  <div class="grades">
-  <div class="card"><div class="k">CUT · the recovery</div><div class="big">+42.2% sales</div>
-   <p>Microchip makes microcontrollers, analog, connectivity and security chips for cars, factories, aerospace, defense and data centers. Long design cycles and a big ecosystem of parts and software keep customers sticky.</p>
-   <table class="stack"><thead><tr><th>Sept quarter (GAAP)</th><th>2025</th><th>2026</th></tr></thead><tbody>
-    <tr><td>Revenue</td><td class="n">$1.140B</td><td class="n">$1.622B</td></tr>
-    <tr><td>Gross margin</td><td class="n">55.9%</td><td class="n">65.9%</td></tr>
-    <tr><td>Operating income</td><td class="n">$88.9M</td><td class="n">$464.5M</td></tr>
-    <tr><td>Operating margin</td><td class="n">7.8%</td><td class="n">28.6%</td></tr>
-    <tr><td>Net income to common</td><td class="n">$13.9M</td><td class="n">$373.6M</td></tr>
-    <tr><td>Diluted EPS</td><td class="n">$0.03</td><td class="n">$0.68</td></tr>
-   </tbody></table>
-   <div class="src">Q2 FY2027 results, Nov 5, 2026</div></div>
-  <div class="card"><div class="k">CLARITY · what's hiding inside</div><div class="big">3 inclusions</div>
-   <ul><li class="flag">Debt principal $5.55B vs cash $457M: net debt ~$5.09B, plus $1.485B of preferred stock ahead of common</li><li class="flag">~$53M of infrequent September-quarter revenue that management doesn't expect to repeat</li><li class="flag">Preferred converts ~March 15, 2028: 23.77M–29.12M gross new shares (4.4%–5.4%). Capped calls may offset some of it.</li><li>Also: cyclical demand, capex may rise from low levels, PMC split may disappoint, PQC spending may be slow</li></ul>
-   <div class="src">10-Q for quarter ended Sept 30, 2026 · Preferred pricing release, Mar 21, 2025</div></div>
-  <div class="card"><div class="k">CARAT · what you pay</div><div class="big">~15× forward</div>
-   <table class="stack"><thead><tr><th>Dec 7, 2026</th><th>MCHP</th><th>NXPI</th><th>TXN</th></tr></thead><tbody>
-    <tr><td>Trailing P/E</td><td class="n">45.66×</td><td class="n">20.32×</td><td class="n">35.55×</td></tr>
-    <tr><td>Forward P/E</td><td class="n">14.95×</td><td class="n">14.74×</td><td class="n">23.91×</td></tr>
-    <tr><td>Price / FCF</td><td class="n">22.65×</td><td class="n">18.58×</td><td class="n">34.25×</td></tr>
-   </tbody></table>
-   <p class="src">Trailing P/E uses GAAP earnings; forward P/E uses adjusted estimates, so the gap isn't all growth. MCHP's last five fiscal year-end readings averaged 28.41× forward P/E and 24.80× P/FCF (five annual observations). Market cap $31.11B (Dec 10).</p>
-   <div class="src">StockAnalysis ratios, Dec 7, 2026 · Robinhood, Dec 10, 2026</div></div>
-  <div class="card"><div class="k">CAPITAL · putting it to work</div><div class="big">$54.40 entry</div>
-   <p>Base value $68 less a 20% margin of safety. The cash-secured put plan is below.</p>
-   <div class="src">Illustrative assumptions, not forecasts</div></div>
+  <div class="grade"><div><div class="k">CUT · THE RECOVERY</div><div class="big">+42.2% sales</div><p class="lead">Microcontrollers, analog, connectivity and security chips for cars, factories, aerospace, defense and data centers. Long design cycles and a big ecosystem keep customers sticky.</p></div>
+   <div><div class="tw"><table class="num"><thead><tr><th>Sept quarter, GAAP</th><th>2025</th><th>2026</th></tr></thead><tbody>
+    <tr><td>Revenue</td><td>$1.140B</td><td>$1.622B</td></tr>
+    <tr><td>Gross margin</td><td>55.9%</td><td>65.9%</td></tr>
+    <tr><td>Operating income</td><td>$88.9M</td><td>$464.5M</td></tr>
+    <tr><td>Operating margin</td><td>7.8%</td><td>28.6%</td></tr>
+    <tr><td>Net income to common</td><td>$13.9M</td><td>$373.6M</td></tr>
+    <tr><td>Diluted EPS</td><td>$0.03</td><td>$0.68</td></tr>
+   </tbody></table></div><div class="src">Q2 FY2027 results, Nov 5, 2026</div></div></div>
+
+  <div class="grade"><div><div class="k">CLARITY · WHAT'S INSIDE</div><div class="big">3 inclusions</div><p class="lead">Real flaws that keep the grade down.</p></div>
+   <div><ul><li class="flag">Debt principal $5.55B vs cash $457M: net debt ~$5.09B, plus $1.485B of preferred stock ahead of common</li><li class="flag">~$53M of infrequent September-quarter revenue that management doesn't expect to repeat</li><li class="flag">Preferred converts ~March 15, 2028: 23.77M–29.12M gross new shares (4.4%–5.4%). Capped calls may offset some of it.</li><li>Also: cyclical demand, capex may rise from low levels, the PMC split may disappoint, PQC spending may be slow</li></ul>
+   <div class="src">10-Q, quarter ended Sept 30, 2026 · Preferred pricing release, Mar 21, 2025</div></div></div>
+
+  <div class="grade"><div><div class="k">CARAT · WHAT YOU PAY</div><div class="big">~15× forward</div><p class="lead">Market cap $31.11B (Dec 10). Five fiscal year-end readings averaged 28.41× forward P/E and 24.80× P/FCF.</p></div>
+   <div><div class="tw"><table class="num"><thead><tr><th>Dec 7, 2026</th><th>MCHP</th><th>NXPI</th><th>TXN</th></tr></thead><tbody>
+    <tr><td>Trailing P/E</td><td>45.66×</td><td>20.32×</td><td>35.55×</td></tr>
+    <tr><td>Forward P/E</td><td>14.95×</td><td>14.74×</td><td>23.91×</td></tr>
+    <tr><td>Price / free cash flow</td><td>22.65×</td><td>18.58×</td><td>34.25×</td></tr>
+   </tbody></table></div><div class="src">Trailing P/E uses GAAP earnings and forward P/E uses adjusted estimates, so the gap isn't all growth. StockAnalysis, Dec 7, 2026 · Robinhood, Dec 10, 2026</div></div></div>
+
+  <div class="grade"><div><div class="k">CAPITAL · PUTTING IT TO WORK</div><div class="big">$54.40 entry</div><p class="lead">Base value $68 less a 20% margin of safety.</p></div>
+   <div><div class="tw"><table class="num"><thead><tr><th>Scenario</th><th>EPS</th><th>P/E</th><th>Value</th><th>vs $57.20</th></tr></thead><tbody>
+    <tr><td>Bear</td><td>$2.75</td><td>13×</td><td>$35.75</td><td class="flag">−37.5%</td></tr>
+    <tr><td>Base</td><td>$4.00</td><td>17×</td><td>$68.00</td><td>+18.9%</td></tr>
+    <tr><td>Bull</td><td>$4.75</td><td>22×</td><td>$104.50</td><td class="ok">+82.7%</td></tr>
+   </tbody></table></div><div class="src">Illustrative normalized adjusted EPS assumptions, not analyst targets, forecasts or guaranteed outcomes. No separate value added for PMC Solutions or PQC.</div></div></div>
  </div>
 </div></section>
 
@@ -106,39 +122,37 @@ ol li,ul li{margin:6px 0}
  <div>
   <h2>Three catalysts</h2>
   <ol>
-   <li><b>Raised guidance.</b> Dec-quarter sales guide moved from down 3% to up 1% (Nov 5) to down 1% to up 1% sequentially (Nov 29).</li>
-   <li><b>PMC Solutions.</b> Data center business to operate standalone from April 1, 2027, report separately from the June 2027 quarter; Microchip intends to pursue an IPO over the next 12–18 months and keep at least 80%. Management intentions, not guarantees.</li>
+   <li><b>Raised guidance.</b> The December-quarter sales guide moved from down 3% to up 1% (Nov 5) to down 1% to up 1% sequentially (Nov 29).</li>
+   <li><b>PMC Solutions.</b> The data center business is set to run standalone from April 1, 2027 and report separately from the June 2027 quarter. Microchip intends to pursue an IPO over the next 12–18 months and keep at least 80%. These are management intentions, not guarantees.</li>
    <li><b>Post-quantum security.</b> After the NSA's Dec 2, 2026 call to accelerate (building on Executive Order 14412, June 2026) and OpenAI and Anthropic's Dec 5 plan to migrate in 1H 2027, Microchip and PMC Solutions launched a PQC lineup on Dec 10, including MEC175xB embedded controllers, TS1800 root of trust controllers and Switchtec Gen 6 PCIe switches. <span class="flag">No PQC revenue or orders reported yet; none included in our valuation.</span></li>
   </ol>
-  <h2 style="margin-top:28px">Cash flow, six months to Sept 30, 2026</h2>
-  <table class="stack"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
-   <tr><td>Operating cash flow</td><td class="n">$930.7M (vs $363.7M)</td></tr>
-   <tr><td>Capital expenditure</td><td class="n">$37.0M</td></tr>
-   <tr><td>Free cash flow</td><td class="n">$893.7M</td></tr>
-   <tr><td>Common + preferred dividends</td><td class="n">$494.5M + $55.6M</td></tr>
-   <tr><td>Left after both dividends</td><td class="n">$343.6M (~1.62× coverage)</td></tr>
-  </tbody></table>
+  <h2 style="margin-top:28px">Cash flow, six months to Sept 30</h2>
+  <div class="tw"><table class="num"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
+   <tr><td>Operating cash flow (vs $363.7M)</td><td>$930.7M</td></tr>
+   <tr><td>Capital expenditure</td><td>−$37.0M</td></tr>
+   <tr><td>Free cash flow</td><td>$893.7M</td></tr>
+   <tr><td>Common dividends</td><td>−$494.5M</td></tr>
+   <tr><td>Preferred dividends</td><td>−$55.6M</td></tr>
+   <tr><td>Left after both dividends</td><td>$343.6M</td></tr>
+   <tr><td>Dividend coverage</td><td>~1.62×</td></tr>
+  </tbody></table></div>
   <p class="src">Capex is unusually low and flatters free cash flow.</p>
  </div>
  <div>
-  <h2>Fair-value scenarios</h2>
-  <table class="stack"><thead><tr><th>Case</th><th>EPS</th><th>P/E</th><th>Value</th><th>vs $57.20</th></tr></thead><tbody>
-   <tr><td>Bear</td><td class="n">$2.75</td><td class="n">13×</td><td class="n">$35.75</td><td class="n flag">−37.5%</td></tr>
-   <tr><td>Base</td><td class="n">$4.00</td><td class="n">17×</td><td class="n">$68.00</td><td class="n">+18.9%</td></tr>
-   <tr><td>Bull</td><td class="n">$4.75</td><td class="n">22×</td><td class="n">$104.50</td><td class="n ok">+82.7%</td></tr>
-  </tbody></table>
-  <p class="src">Illustrative normalized adjusted EPS assumptions, not analyst targets, forecasts or guaranteed outcomes. No separate value added for PMC Solutions or PQC.</p>
-  <h2 style="margin-top:28px">My play, worked out</h2>
-  <table class="stack"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
-   <tr><td>Support</td><td class="n">~$55 shelf · $53.42 52-wk low</td></tr>
-   <tr><td>Candidate put</td><td class="n">$50 strike, Jan 15, 2027</td></tr>
-   <tr><td>Mid price, Dec 10 close</td><td class="n">~$1.73 (bid $1.40 / ask $2.05)</td></tr>
-   <tr><td>Delta</td><td class="n">~0.22</td></tr>
-   <tr><td>Return if it expires</td><td class="n">3.45% in 36 days</td></tr>
-   <tr><td>Annualized (simple, gross)</td><td class="n">~35% (~28% at the bid)</td></tr>
-   <tr><td>Cost if assigned</td><td class="n">$48.27</td></tr>
-  </tbody></table>
-  <p class="note">Historical prices, not a live quote. Annualized premium is a yardstick, not an actual investment return. Assignment means buying 100 shares at the strike; below $48.27 the position loses money like any shareholder. Disclosure: I don't own MCHP. I'm considering selling a cash-secured put on it.</p>
+  <h2>My play, worked out</h2>
+  <div class="tw"><table class="num"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
+   <tr><td>Share price, Dec 10 close</td><td>$57.20</td></tr>
+   <tr><td>Support shelf</td><td>~$55</td></tr>
+   <tr><td>52-week low</td><td>$53.42</td></tr>
+   <tr><td>Put to sell</td><td>$50, Jan 15, 2027</td></tr>
+   <tr><td>Mid price (bid $1.40 / ask $2.05)</td><td>~$1.73</td></tr>
+   <tr><td>Delta</td><td>~0.22</td></tr>
+   <tr><td>Cash set aside</td><td>$5,000</td></tr>
+   <tr><td>Return if it expires</td><td>3.45% in 36 days</td></tr>
+   <tr><td>Annualized, simple (at the bid ~28%)</td><td>~35%</td></tr>
+   <tr><td>Cost if assigned</td><td>$48.27</td></tr>
+  </tbody></table></div>
+  <p class="note">Dec 10 closing prices, not a live quote. Annualized premium is a yardstick, not an actual investment return. Assignment means buying 100 shares at the strike; below $48.27 the position loses money like any shareholder. Disclosure: I don't own MCHP. I'm considering selling a cash-secured put on it.</p>
   <h2 style="margin-top:28px">Thesis breaks if</h2>
   <ul><li>Revenue shrinks again</li><li>Margins deteriorate</li><li>Net debt rises</li><li>Cash can't cover dividends and obligations</li></ul>
  </div>
